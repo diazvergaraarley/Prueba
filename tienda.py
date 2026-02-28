@@ -12,9 +12,15 @@ else:
 
 final_total = subtotal - discount
 
+iva = final_total * 0.19
+
+final_total_iva = final_total + iva
+
 print ("-----Receipt-----")
 print ("Customer name: ", name)
 print ("Product: ", product)
 print ("Subtotal: ", subtotal)
 print ("Discounted ammount: ", discount)
-print ("Total billed: ", final_total)
+print ("IVA 19%: ", iva)
+print ("Total before taxes: ", final_total)
+print ("Total Billed: ", final_total_iva)
