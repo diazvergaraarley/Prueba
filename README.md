@@ -18,3 +18,12 @@ New functionalities, level 2:
 
 Corrections applied:
  - reduced the ammount of floating digits to 2 using print (f"...{value:.2f}")
+
+ Functionalities, level 3:
+    It now asks for the customer type: discriminates whether the customer is either "VIP" or "REGULAR"
+    When customer type identified "REGULAR":
+        -gives 5% discount 
+    When customer type identified "VIP": 
+        - gives 10% discount if subtotal is lower than $200.000
+        - gives 15% discount if subtotal is equal or higher than $200.000
+        
