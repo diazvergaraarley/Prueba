@@ -1,13 +1,40 @@
 name = str (input ("Insert Customer name: "))
+if name.strip() == "":
+   print("Name Mandatory ; can't be empty...")
+   exit()
+
 product = str (input ("Insert the Product name: "))
-price = float (input ("Insert the Product Price: "))
-quantity = int (input ("Isert the quantity: "))
+if product.strip() == "":
+    print("Invalid product name")
+    exit()
+
+try:
+    price = float (input ("Insert the Product Price: "))
+except ValueError:
+    print("Invalid price; must be a number")
+    exit()
+
+if price <=0:
+    print("Invalid ammount; can't be 0 or less")
+    exit()
+
+try:
+    quantity = int (input ("Isert the quantity: "))
+except ValueError:
+    print("Invalid quantity; must be a number")
+    exit()
+if quantity <= 0:
+    print("Invalid quantity; can't be 0 or less")
+    exit()
+
 print("Customer Type:")
 print("1 → Regular")
 print("2 → VIP")
+print("3 → Non-subscribed Customer")
 Customer_Type = int(input("Select customer type: "))
 
 subtotal = price * quantity
+
 
 if Customer_Type == 1: # Regular
     discount_rate = 0.05
@@ -18,7 +45,7 @@ elif Customer_Type == 2: # VIP
 
 else:
     discount_rate = 0
-    customer_label = "Unknown"
+    customer_label = "NSC"
 
 discount = subtotal * discount_rate
 

@@ -26,4 +26,13 @@ Corrections applied:
     When customer type identified "VIP": 
         - gives 10% discount if subtotal is lower than $200.000
         - gives 15% discount if subtotal is equal or higher than $200.000
-        
+
+Functionalities, level 4:
+    Now the cashier machine makes validations over:
+        - customer name
+        - product name
+        - product price
+        - product quantity
+    so that:
+        -when a wrong value is entered (blank inputs or letters where a number should be), code prompts an error message indicating either if it's empty or the value is invalid. 
+
