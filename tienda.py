@@ -54,13 +54,20 @@ final_total = subtotal - discount
 iva = final_total * 0.19
 
 final_total_iva = final_total + iva
+if final_total_iva < 50000:
+    purchase_type = "Small Purchase"
+elif final_total_iva <= 150000:
+    purchase_type = "Medium Purchase"
+else:
+    purchase_type = "Big Purchase"
+
 
 print ("-----Receipt-----")
-print (f"Customer Type: {customer_label}")
-print (f"Customer name: , {name}")
+print (f"Thank you for your Purchase, {name}, you're a {customer_label} customer.")
 print (f"Product: , {product}")
 print (f"Subtotal: , {subtotal:.2f}")
 print (f"Discounted ammount: , {discount:.2f}")
 print (f"IVA 19%: , {iva:.2f}")
 print (f"Total before taxes: , {final_total:.2f}")
 print (f"Total Billed: , {final_total_iva:.2f}")
+print (f"We appreciate your {purchase_type}, please come back soon!!!")

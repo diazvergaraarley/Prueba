@@ -36,3 +36,11 @@ Functionalities, level 4:
     so that:
         -when a wrong value is entered (blank inputs or letters where a number should be), code prompts an error message indicating either if it's empty or the value is invalid. 
 
+Functionalities, level 5:
+    A feature was added to identify now when a purchase is:
+        - Small
+        - Medium
+        - Big
+    The final message was modified to print on the receipt the following format:
+        Thank you for your purchase, (customer name), you're a (customer type)
+    And, inserted an appreciation message on the last line.
