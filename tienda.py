@@ -61,13 +61,21 @@ elif final_total_iva <= 150000:
 else:
     purchase_type = "Big Purchase"
 
+def print_receipt(name, customer_label, product, subtotal, discount, iva, final_total, final_total_iva,
+                  purchase_type):
+     receipt = f"""
 
-print ("-----Receipt-----")
-print (f"Thank you for your Purchase, {name}, you're a {customer_label} customer.")
-print (f"Product: , {product}")
-print (f"Subtotal: , {subtotal:.2f}")
-print (f"Discounted ammount: , {discount:.2f}")
-print (f"IVA 19%: , {iva:.2f}")
-print (f"Total before taxes: , {final_total:.2f}")
-print (f"Total Billed: , {final_total_iva:.2f}")
-print (f"We appreciate your {purchase_type}, please come back soon!!!")
+-----Receipt-----
+Thank you for your Purchase, {name}, you're a {customer_label} customer.
+Product: {product}
+Subtotal: {subtotal:.2f}
+Discounted ammount:{discount:.2f}
+IVA 19%:{iva:.2f}
+Total before taxes:{final_total:.2f}
+Total Billed:{final_total_iva:.2f}
+We appreciate your {purchase_type}, please come back soon!!!
+"""
+     print(receipt)
+
+print_receipt(name, customer_label, product, subtotal, discount, iva, final_total, final_total_iva,
+                  purchase_type)

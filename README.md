@@ -44,3 +44,6 @@ Functionalities, level 5:
     The final message was modified to print on the receipt the following format:
         Thank you for your purchase, (customer name), you're a (customer type)
     And, inserted an appreciation message on the last line.
+
+Modifications:
+    Changed the print receipt section to include all the receipt inside of a defined function wit a single print. 
